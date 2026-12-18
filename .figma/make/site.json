@@ -1,0 +1,10 @@
+{
+  "description": "Gestiona rutinas, ejercicios, planes de nutrición, evaluaciones y progreso en una app de fitness interactiva diseñada para seguir tu entrenamiento y bienestar.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
